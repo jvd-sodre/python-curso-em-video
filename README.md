@@ -14,3 +14,8 @@ Sou estudante de Engenharia Aeroespacial na UFMG e estou aprendendo programaçã
 ## Ferramentas
 
 Python · VS Code · Git · GitHub
+
+## Fontes de estudo
+
+- **Python:** Curso em Vídeo, do professor Gustavo Guanabara — base dos exercícios e das aulas registradas neste repositório.
+- **Git e GitHub:** Curso em Vídeo, do professor Gustavo Guanabara — base da prática de versionamento e publicação dos estudos.
