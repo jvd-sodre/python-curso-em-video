@@ -1,0 +1,13 @@
+#ex.1
+nome=input("Digite seu nome: ")
+print("Olá,",nome,", bem vindo!")
+print("Agora vamos coletar algumas informações sobre você.")
+dia=input("Digite o dia de seu nascimento: ")
+mes=input("Digite o mês de seu nascimento: ")
+ano=input("Digite o ano de seu nascimento: ")
+print("você nasceu em:",dia,"/",mes,"/",ano,"e seu nome é:",nome)
+print("agora vou somar os números que você digitar")
+num1=input("Digite o primeiro número: ")
+num2=input("Digite o segundo número: ")
+soma=int(num1)+int(num2)
+print("A soma de",num1,"e",num2,"é:",soma)
