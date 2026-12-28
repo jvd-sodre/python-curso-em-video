@@ -80,10 +80,53 @@ print('O total do seu salário no referido mês é: {}'.format(salário))
 salario_mensal=float(input("Digite quanto você ganha por mês: "))
 salario_semanal=salario_mensal/4
 salario_diario=salario_semanal/7
-salario_hora=salario_diario/8
+salario_hora=salario_diario/24
 salario_minuto=salario_hora/60
 print('Você ganha por semana: {}'.format(salario_semanal))
 print('Você ganha por dia: {}'.format(salario_diario))
 print('Você ganha por hora: {}'.format(salario_hora))
 print('Você ganha por minuto: {}'.format(salario_minuto))
+
+#ex. 16 - crie um programa que leia um número real qualquer pelo teclado e mostre na tela a sua porção inteira. Ex: Digite um número: 6.127, O número 6.127 tem a parte inteira 6.
+from math import trunc
+num = float(input("Digite um número real qualquer: "))
+print('O número {} tem a parte inteira {}'.format(num, trunc(num)))
+
+#ex.17 - faça um programa que leia o comprimento do cateto oposto e do cateto adjacente de um triângulo retângulo, calcule e mostre o comprimento da hipotenusa.
+from math import hypot
+co = float(input("Digite o comprimento do cateto oposto: "))
+ca = float(input("Digite o comprimento do cateto adjacente: "))
+print('O comprimento da hipotenusa é: {:.2f}'.format(hypot(co, ca)))
+
+#ex. 18 - faça um programa que leia um ângulo qualquer e mostre na tela o valor do seno, cosseno e tangente desse ângulo.
+from math import radians, sin, cos, tan
+angulo = float(input("Digite um ângulo qualquer: "))
+print('O ângulo de {} tem o seno de {:.2f}, cosseno de {:.2f} e tangente de {:.2f}'.format(angulo, sin(radians(angulo)), cos(radians(angulo)), tan(radians(angulo)))) # nesse caso o angulo é convertido para radianos, pois as funções seno, cosseno e tangente trabalham com radianos.
+
+#ex. 19 - um professor quer sortear um dos seus quatro alunos para apagar o quadro. Faça um programa que ajude ele, lendo o nome deles e escrevendo o nome do escolhido.
+from random import choice
+aluno1 = input("Digite o nome do primeiro aluno: ")
+aluno2 = input("Digite o nome do segundo aluno: ")
+aluno3 = input("Digite o nome do terceiro aluno: ")
+aluno4 = input("Digite o nome do quarto aluno: ")
+lista = [aluno1, aluno2, aluno3, aluno4]
+escolhido = choice(lista)
+print('O aluno escolhido foi: {}'.format(escolhido))
+
+#ex. 20 - um professor quer sortear a ordem de apresentação de trabalhos dos seus quatro alunos. Faça um programa que ajude ele, lendo o nome deles e escrevendo a ordem sorteada.
+from random import shuffle
+aluno1 = input("Digite o nome do primeiro aluno: ")
+aluno2 = input("Digite o nome do segundo aluno: ")
+aluno3 = input("Digite o nome do terceiro aluno: ")
+aluno4 = input("Digite o nome do quarto aluno: ")
+lista = [aluno1, aluno2, aluno3, aluno4]
+shuffle(lista)
+print('A ordem de apresentação é: {}'.format(lista))
+
+#ex. 21 - faça um programa em python que abra e reproduza o áudio de um arquivo mp3.
+import pygame
+pygame.mixer.init()
+pygame.mixer.music.load('ex21.mp3')
+pygame.mixer.music.play()
+input('Tocando... aperte Enter para parar')
 
