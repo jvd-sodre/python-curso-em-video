@@ -1,8 +1,6 @@
 # Python — Estudos de Férias 2026/27 · UFMG
 
-Exercícios e projetos dos meus estudos de férias (dez/2026 a fev/2027): Python, Git/GitHub e análise de dados.
-
-Sou estudante de Engenharia Aeroespacial na UFMG e estou aprendendo programação do zero, com 5h de estudo por semana. Este repositório é meu registro de evolução: exercícios pequenos, commits frequentes e, no final, um projeto prático publicado aqui.
+Exercícios e projetos dos meus estudos sobre: Python, Git/GitHub e análise de dados.
 
 ## O que tem aqui
 
@@ -10,16 +8,6 @@ Sou estudante de Engenharia Aeroespacial na UFMG e estou aprendendo programaçã
 - Prática de Git e GitHub no dia a dia
 - Python para dados (NumPy, Pandas, Matplotlib)
 - Projeto final das férias
-
-## Estrutura
-
-```
-python-mundo-1/
-  aula-04-primeiros-comandos/   aula04.py + exercicios/
-  aula-06-tipos-primitivos/     aula06.py
-  aula-07-operadores-aritmeticos/  aula07.py + exercicios/ (05 a 15)
-  aula-08-utilizando-modulos/   aula08.py + exercicios/ (16 a 21)
-```
 
 ## Ferramentas
 
