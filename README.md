@@ -1,4 +1,4 @@
-# Python — Estudos de Férias 2026/27 · UFMG
+# Python — Estudos — Curso em video · UFMG
 
 Exercícios e projetos dos meus estudos sobre: Python, Git/GitHub e análise de dados.
 
